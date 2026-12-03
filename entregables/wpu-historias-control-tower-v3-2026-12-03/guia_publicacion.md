@@ -1,6 +1,6 @@
 # Historias Control Tower v3 · WePlaceU · 03-dic-2026
 
-Reemplaza a `wpu-historias-control-tower-v2-2026-12-03_SUPERADA-usar-v3`. Ninguna foto de esta versión está en el feed de WePlaceU: las cuatro fotos de ruta salen del banco de escenas Magnific y no se han publicado. Mantiene el registro de la v2, que quitó la numeración, los rótulos, los chips, los puntos que pulsan y los botones tipo píldora. El registro es editorial: una frase por historia, foto real a sangre o pantalla real de Control Tower con movimiento de cámara.
+Reemplaza a `wpu-historias-control-tower-v2-2026-12-03_SUPERADA-usar-v3`. Ninguna foto de esta versión está en el feed de WePlaceU: las cuatro fotos de ruta salen del banco de escenas Magnific y no se han publicado. Mantiene el registro de la v2, que quitó la numeración, los rótulos, los chips, los puntos que pulsan y los botones tipo píldora. El registro es editorial: una frase por historia, escena de ruta a sangre o pantalla real de Control Tower con movimiento de cámara.
 
 ## Qué se sube
 
