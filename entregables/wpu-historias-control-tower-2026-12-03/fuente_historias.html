@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#222;font-family:Poppins,sans-serif;color:#fff}
+.s{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0B1322;margin-bottom:30px}
+.ph{position:absolute;left:0;right:0;background-size:cover;background-position:center;animation:kb 6s linear both;transform-origin:50% 60%}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
+.g{position:absolute;inset:0;pointer-events:none}
+.top{position:absolute;left:90px;right:90px;top:250px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+.top img{height:40px}
+.live{font-family:'IBM Plex Mono',monospace;font-size:24px;letter-spacing:.12em;display:flex;align-items:center;gap:14px;color:#fff}
+.dot{width:16px;height:16px;border-radius:50%;background:#57C0BF;box-shadow:0 0 0 0 rgba(87,192,191,.6);animation:pulse 1.4s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(87,192,191,.7)}100%{box-shadow:0 0 0 22px rgba(87,192,191,0)}}
+.t{position:absolute;left:90px;right:90px;top:380px;z-index:5;animation:up .8s cubic-bezier(.2,.7,.2,1) .15s both}
+@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.eb{font-family:'IBM Plex Mono',monospace;font-size:28px;letter-spacing:.16em;color:#57C0BF;margin-bottom:30px}
+h1{font-weight:600;font-size:92px;line-height:1.04;letter-spacing:-.03em}
+p{font-weight:400;font-size:40px;line-height:1.32;margin-top:30px;color:rgba(255,255,255,.85)}
+.card{position:absolute;z-index:6;background:#fff;border-radius:24px;padding:12px;box-shadow:0 30px 80px rgba(0,0,0,.5);animation:card .9s cubic-bezier(.2,.7,.2,1) .7s both}
+@keyframes card{from{opacity:0;transform:translateY(80px) scale(.97)}to{opacity:1;transform:none}}
+.card img{display:block;width:100%;border-radius:14px}
+.card.b{animation-delay:1.2s}
+.lbl{position:absolute;z-index:7;top:-26px;left:28px;font-family:'IBM Plex Mono',monospace;font-size:22px;letter-spacing:.1em;color:#13202F;background:#fff;border-radius:999px;padding:10px 20px;box-shadow:0 8px 22px rgba(0,0,0,.25);white-space:nowrap}
+.lbl:before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:#57C0BF;margin-right:12px;vertical-align:1px}
+.ping{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:rgba(87,192,191,.9);animation:pulse 1.2s ease-out infinite;z-index:8}
+.chip{position:absolute;z-index:6;left:90px;bottom:330px;display:inline-flex;align-items:center;gap:16px;background:rgba(255,255,255,.95);color:#13202F;border-radius:999px;padding:20px 34px 20px 26px;font-family:'IBM Plex Mono',monospace;font-size:26px;letter-spacing:.04em;animation:up .6s ease 1.6s both}
+.chip b{width:15px;height:15px;border-radius:50%;background:#57C0BF;animation:pulse 1.4s ease-out infinite}
+.btn{display:inline-block;margin-top:46px;background:#57C0BF;color:#0B1322;border-radius:999px;padding:30px 54px;font-weight:600;font-size:42px;animation:up .6s ease 1s both,glow 2s ease-in-out 1.6s infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(87,192,191,.0)}50%{box-shadow:0 0 0 14px rgba(87,192,191,.22)}}
+.small{font-family:'IBM Plex Mono',monospace;font-size:26px;letter-spacing:.06em;color:rgba(255,255,255,.75);margin-top:34px;animation:up .6s ease 1.3s both}
+</style></head><body>
+
+<section class="s" id="h1">
+ <div class="ph" style="inset:0;background-image:url(../wpu-carrusel-control-tower-v2-fotos-reales-2026-12-03/fotos_y_capturas_wpu/traslado-tractos-por-sus-propios-medios-en-ruta.webp)"></div>
+ <div class="g" style="background:linear-gradient(180deg,rgba(11,19,34,.92) 0%,rgba(11,19,34,.7) 30%,rgba(11,19,34,.1) 52%,rgba(11,19,34,0) 70%,rgba(11,19,34,.5) 100%)"></div>
+ <div class="top"><img src="https://weplaceu.cl/wp-content/themes/weplaceu-2026/img/logo-weplaceu-blanco.png"><span class="live"><span class="dot"></span>EN LÍNEA</span></div>
+ <div class="t"><div class="eb">WEPLACEU CONTROL TOWER</div><h1>¿Dónde va tu camión ahora mismo?</h1></div>
+ <div class="chip"><b></b>Toca para ver cómo se sabe →</div>
+</section>
+
+<section class="s" id="h2">
+ <div class="ph" style="inset:0;background-image:url(../wpu-carrusel-control-tower-v2-fotos-reales-2026-12-03/fotos_y_capturas_wpu/traslado-tracto-en-ruta.webp);filter:saturate(.8)"></div>
+ <div class="g" style="background:linear-gradient(180deg,rgba(11,19,34,.94) 0%,rgba(11,19,34,.8) 36%,rgba(11,19,34,.38) 60%,rgba(11,19,34,.55) 100%)"></div>
+ <div class="top"><img src="https://weplaceu.cl/wp-content/themes/weplaceu-2026/img/logo-weplaceu-blanco.png"><span class="live" style="color:rgba(255,255,255,.6)">SIN SEÑAL</span></div>
+ <div class="t"><div class="eb">EL PROBLEMA</div><h1>Si para saberlo hay que llamar al conductor…</h1><p>…o pedir fotos por WhatsApp, la operación no está bajo control.</p></div>
+</section>
+
+<section class="s" id="h3">
+ <div class="ph" style="top:0;height:1150px;background-image:url(../wpu-carrusel-control-tower-v2-fotos-reales-2026-12-03/fotos_y_capturas_wpu/retiro-tractos-nuevos-puerto-1440.webp)"></div>
+ <div class="g" style="background:linear-gradient(180deg,rgba(11,19,34,.95) 0%,rgba(11,19,34,.85) 26%,rgba(11,19,34,.45) 38%,rgba(11,19,34,.2) 46%,rgba(11,19,34,.45) 53%,#0B1322 60%)"></div>
+ <div class="top"><img src="https://weplaceu.cl/wp-content/themes/weplaceu-2026/img/logo-weplaceu-blanco.png"><span class="live"><span class="dot"></span>01 / 03</span></div>
+ <div class="t"><div class="eb">01 · RETIRO</div><h1>Sale documentado.</h1><p>Checklist y fotos de la unidad, desde el celular del conductor.</p></div>
+ <div class="card" style="left:200px;right:200px;top:860px"><div class="lbl">PANTALLA REAL · CHECKLIST</div><img src="../wpu-carrusel-control-tower-v2-fotos-reales-2026-12-03/fotos_y_capturas_wpu/control-tower-checklist-digital.webp"></div>
+</section>
+
+<section class="s" id="h4">
+ <div class="g" style="background:radial-gradient(1200px 900px at 50% 75%,#13253d 0%,#0B1322 70%)"></div>
+ <div class="top"><img src="https://weplaceu.cl/wp-content/themes/weplaceu-2026/img/logo-weplaceu-blanco.png"><span class="live"><span class="dot"></span>02 / 03</span></div>
+ <div class="t"><div class="eb">02 · EN RUTA</div><h1>Lo ves en el mapa.</h1><p>Ubicación, paradas y avance, en línea. Sin llamar a nadie.</p></div>
+ <div class="card" style="left:90px;width:620px;top:840px"><div class="lbl">TRASLADO NORTE–SUR</div><div style="position:relative"><img src="../wpu-carrusel-control-tower-v2-fotos-reales-2026-12-03/fotos_y_capturas_wpu/control-tower-traslado-norte-sur.webp"><span class="ping" style="left:41.9%;top:27.5%"></span></div></div>
+ <div class="card b" style="right:70px;width:520px;top:1210px"><div class="lbl">RUTA EN EL MAPA</div><img src="../wpu-carrusel-control-tower-v2-fotos-reales-2026-12-03/fotos_y_capturas_wpu/control-tower-ruta-traslado.webp"></div>
+</section>
+
+<section class="s" id="h5">
+ <div class="ph" style="top:0;height:1150px;background-image:url(../wpu-carrusel-control-tower-v2-fotos-reales-2026-12-03/fotos_y_capturas_wpu/tractos-nuevos-traslado-concesionario-960.webp)"></div>
+ <div class="g" style="background:linear-gradient(180deg,rgba(11,19,34,.95) 0%,rgba(11,19,34,.85) 26%,rgba(11,19,34,.45) 38%,rgba(11,19,34,.2) 46%,rgba(11,19,34,.45) 53%,#0B1322 60%)"></div>
+ <div class="top"><img src="https://weplaceu.cl/wp-content/themes/weplaceu-2026/img/logo-weplaceu-blanco.png"><span class="live"><span class="dot"></span>03 / 03</span></div>
+ <div class="t"><div class="eb">03 · ENTREGA</div><h1>Sabes quién lo recibió.</h1><p>Firma, fotos y PDF de la entrega, asociados al chasis.</p></div>
+ <div class="card" style="left:70px;right:70px;top:1000px"><div class="lbl">PANTALLA REAL · PRUEBA DE ENTREGA</div><img src="../wpu-carrusel-control-tower-v2-fotos-reales-2026-12-03/fotos_y_capturas_wpu/control-tower-prueba-de-entrega-fotos.webp"></div>
+</section>
+
+<section class="s" id="h6">
+ <div class="ph" style="bottom:0;height:1000px;background-image:url(../wpu-carrusel-control-tower-v2-fotos-reales-2026-12-03/fotos_y_capturas_wpu/patio-tractos-nuevos-traslado-weplaceu.webp)"></div>
+ <div class="g" style="background:linear-gradient(180deg,#0B1322 0%,#0B1322 46%,rgba(11,19,34,.2) 62%,rgba(11,19,34,0) 75%,rgba(11,19,34,.55) 100%)"></div>
+ <div class="top"><img src="https://weplaceu.cl/wp-content/themes/weplaceu-2026/img/logo-weplaceu-blanco.png"><span class="live"><span class="dot"></span>EN LÍNEA</span></div>
+ <div class="t"><div class="eb">CONVERSEMOS</div><h1>Mira tu propia operación en Control Tower.</h1><div class="btn">Responde DEMO</div><div class="small">a esta historia · o en weplaceu.cl</div></div>
+</section>
+</body></html>
