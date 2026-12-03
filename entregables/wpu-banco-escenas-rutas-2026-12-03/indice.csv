@@ -1,0 +1,21 @@
+id,zona,escena_referencial,encuadre,camiones,luz,espacio_texto,uso_sugerido,retoque,usada_en
+N1,Norte,Ruta 5 Norte · desierto de Atacama,dron oblicuo,3 tractos en convoy,mañana,arriba,portada / servicio de traslado en convoy,ninguno,carrusel CT v1 (no publicado)
+N2,Norte,Ruta 1 costera · Iquique–Tocopilla,dron sobre el mar,1 tracto,mañana con camanchaca,arriba,cobertura norte / rutas exigentes,ninguno,"historias CT v3, historia 2 · 03-dic-2026"
+N3,Norte,Ruta 5 · Pampa del Tamarugal,cenital,2 tractos,tarde,arriba izquierda,control y seguimiento,ninguno,historia única CT · 03-dic-2026
+N4,Norte,Ruta 5 · Copiapó,lateral bajo,1 tracto con luces,atardecer,arriba,tracto protagonista / ficha de servicio,se borró logo de marca y texto de parrilla,
+N5,Norte,desierto de Atacama,a ras de suelo,1 tracto detenido,hora azul,arriba,disponibilidad / operación 24 h,ninguno,carrusel CT v1 (no publicado)
+C1,Centro,Ruta 5 Sur · valle central,dron,2 tractos,tarde,arriba,portada / traslado de flota,ninguno,carrusel CT v1 (no publicado)
+C2,Centro,Ruta 68 · Santiago–Valparaíso,dron oblicuo,3 tractos,mañana,arriba,traslado a puerto,ninguno,carrusel CT v1 (no publicado)
+C3,Centro,autopista · Santiago con cordillera,a nivel de calle,2 tractos,amanecer,arriba,cierre / contacto,se borraron logo de marca y patentes,carrusel CT v1 (no publicado)
+C4,Centro,puente sobre el río Maipo,cenital,1 tracto,mañana,laterales,precisión / ruta exacta,ninguno,
+C5,Centro,patio de tractos,dron,8 tractos estacionados,amanecer,arriba,entrega a concesionario / patio,ninguno,carrusel CT v1 (no publicado)
+S1,Sur,Ruta 5 Sur · Osorno con volcán,carretera,1 tracto,mañana,arriba,cobertura sur,se borraron patentes y texto de faldones,
+S2,Sur,Araucanía con lluvia,trasero bajo,1 tracto,lluvia,arriba,cualquier clima / seguridad,ninguno,carrusel CT v1 (no publicado)
+S3,Sur,puente sobre el río Biobío,dron oblicuo,2 tractos,nublado,arriba,cobertura sur,ninguno,"historias CT v3, historia 6 · 03-dic-2026"
+S4,Sur,bosque de pino · Biobío,cenital,1 tracto,suave,arriba,ruta forestal,ninguno,
+S5,Sur,lago Llanquihue con volcán Calbuco,carretera,1 tracto,amanecer,arriba,cierre de serie sur,se borraron patentes y texto de panel trasero,carrusel CT v1 (no publicado)
+K1,Cordillera,Los Caracoles · Ruta 60,panorámica,2 tractos subiendo,fría y clara,arriba,paso fronterizo / rutas exigentes,ninguno,"historias CT v3, historia 1 · 03-dic-2026"
+K2,Cordillera,valle del Aconcagua · Ruta 60,dron oblicuo,3 tractos,tarde,arriba,traslado internacional,ninguno,
+K3,Cordillera,Lonquimay con araucarias,carretera,1 tracto,clara,arriba,paso Pino Hachado,ninguno,"historias CT v3, historia 5 · 03-dic-2026"
+K4,Cordillera,Ruta 11 · altiplano con Parinacota,carretera,1 tracto,mediodía,arriba,paso Chungará / norte grande,ninguno,
+K5,Cordillera,camino de montaña con nieve · Portillo,lateral bajo,1 tracto con luces,nublado invierno,arriba,temporada de invierno,se borró logo de marca y texto de parrilla,
